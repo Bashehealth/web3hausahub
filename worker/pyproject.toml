@@ -1,0 +1,13 @@
+[project]
+name = "web3hausa-worker"
+version = "0.1.0"
+description = "Background job runner for Web3Hausa Scheduler"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+web3hausa-worker = "web3hausa_worker.main:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

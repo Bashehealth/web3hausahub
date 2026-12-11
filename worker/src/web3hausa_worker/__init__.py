@@ -1,0 +1,1 @@
+"""Background publishing worker package."""
